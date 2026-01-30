@@ -1,0 +1,7 @@
+{
+  "name": "Pixel Journey",
+  "description": "An educational animated journey through computer graphics primitives with voice-over narration.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
